@@ -1,9 +1,0 @@
-Project Video (5–7 min): https://youtu.be/<your-video-id>
-
-What the video covers:
-- Project overview & dataset
-- Data loading and exploration
-- Cleaning steps and why each was chosen
-- Business answers
-- Chart walkthrough
-- Findings & suggestions
