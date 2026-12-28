@@ -134,13 +134,6 @@ for the full list (5 findings + 3 suggestions). Summary:
 
 ---
 
-## 🎥 Project Video
-
-A 5–7 minute walkthrough of the code, cleaning steps, charts, and insights
-is linked in [`docs/video_link.txt`](docs/video_link.txt).
-
----
-
 ## ✅ Assessment Checklist
 
 - [x] Notebook runs start-to-finish without errors
